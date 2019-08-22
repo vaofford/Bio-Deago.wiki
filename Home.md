@@ -14,7 +14,7 @@ There are three main steps to each analysis:
 
 ***
 
-##Prerequisites
+## Prerequisites
 
 Before working with DEAGO, you will first need to have installed:
 
