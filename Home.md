@@ -28,7 +28,7 @@ Note: For Sanger pathogens users, these are already available on pcs5 and farm3.
 
 ## User guide
 
-The DEAGO user guide can be found [here](https://github.com/sanger-pathogens/pathogen-informatics-training/blob/master/Notebooks/DEAGO/index.ipynb).
+The DEAGO user guide can be found [here](https://github.com/vaofford/Bio-Deago/user_guide/index.ipynb).
 
 ***
 
